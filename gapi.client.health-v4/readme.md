@@ -167,7 +167,7 @@ Updates the user's profile details.
 await gapi.client.health.users.updateProfile({name: 'name'});
 
 /*
-Updates the user's settings details.
+Updates the user's settings details. Setting enum fields to `*_UNSPECIFIED` values is not supported and returns an `INVALID_ARGUMENT` error.
 */
 await gapi.client.health.users.updateSettings({name: 'name'});
 ```
