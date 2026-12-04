@@ -103,63 +103,6 @@ After that you can use Compute Engine API resources: <!-- TODO: make this work f
 ```typescript
 
 /*
-Lists member instances of the AcceleratorInterconnect.
-*/
-await gapi.client.compute.acceleratorInterconnectMemberInstances.list({ acceleratorInterconnect: "acceleratorInterconnect", project: "project", zone: "zone",  });
-
-/*
-Deletes the specified accelerator interconnect.
-*/
-await gapi.client.compute.acceleratorInterconnects.delete({ acceleratorInterconnect: "acceleratorInterconnect", project: "project", zone: "zone",  });
-
-/*
-Returns all of the details about the specified accelerator interconnect.
-*/
-await gapi.client.compute.acceleratorInterconnects.get({ acceleratorInterconnect: "acceleratorInterconnect", project: "project", zone: "zone",  });
-
-/*
-Creates an accelerator interconnect using the information that you specify
-in the request.
-*/
-await gapi.client.compute.acceleratorInterconnects.insert({ project: "project", zone: "zone",  });
-
-/*
-Retrieves a list of accelerator interconnects that are contained within the
-specified project and zone.
-*/
-await gapi.client.compute.acceleratorInterconnects.list({ project: "project", zone: "zone",  });
-
-/*
-Queries hierarchical formability over dense reservations.
-*/
-await gapi.client.compute.acceleratorInterconnects.queryFormability({ project: "project", zone: "zone",  });
-
-/*
-Deletes the specified AcceleratorPodController resource.
-*/
-await gapi.client.compute.acceleratorPodControllers.delete({ project: "project", resourceId: "resourceId", zone: "zone",  });
-
-/*
-Gets the specified AcceleratorPodController resource.
-*/
-await gapi.client.compute.acceleratorPodControllers.get({ project: "project", resourceId: "resourceId", zone: "zone",  });
-
-/*
-Inserts a new AcceleratorPodController resource.
-*/
-await gapi.client.compute.acceleratorPodControllers.insert({ project: "project", zone: "zone",  });
-
-/*
-Lists the AcceleratorPodController resources in the specified zone.
-*/
-await gapi.client.compute.acceleratorPodControllers.list({ project: "project", zone: "zone",  });
-
-/*
-Patches the specified AcceleratorPodController resource.
-*/
-await gapi.client.compute.acceleratorPodControllers.patch({ project: "project", resourceId: "resourceId", zone: "zone",  });
-
-/*
 Retrieves an aggregated list of accelerator types.
 
 To prevent failure, it is recommended that you set the
@@ -243,28 +186,6 @@ await gapi.client.compute.advice.capacity({ project: "project", region: "region"
 Gets the capacity history.
 */
 await gapi.client.compute.advice.capacityHistory({ project: "project", region: "region",  });
-
-/*
-Deletes the specified AliasNetworkEndpoint.
-*/
-await gapi.client.compute.aliasNetworkEndpoints.delete({ aliasNetworkEndpoint: "aliasNetworkEndpoint", project: "project", zone: "zone",  });
-
-/*
-Returns the specified AliasNetworkEndpoint resource.
-*/
-await gapi.client.compute.aliasNetworkEndpoints.get({ aliasNetworkEndpoint: "aliasNetworkEndpoint", project: "project", zone: "zone",  });
-
-/*
-Creates an AliasNetworkEndpoint in the specified project and zone
-using the data included in the request.
-*/
-await gapi.client.compute.aliasNetworkEndpoints.insert({ project: "project", zone: "zone",  });
-
-/*
-Retrieves a list of AliasNetworkEndpoints available to the specified
-project.
-*/
-await gapi.client.compute.aliasNetworkEndpoints.list({ project: "project", zone: "zone",  });
 
 /*
 Retrieves an aggregated list of autoscalers.
@@ -862,147 +783,6 @@ specified. To update individual fields, please use PATCH instead.
 await gapi.client.compute.firewalls.update({ firewall: "firewall", project: "project",  });
 
 /*
-Retrieves the list of all folder level VM Extension Policy resources
-available to the specified folder.
-
-To prevent failure, it's recommended that you set the
-`returnPartialSuccess` parameter to `true`.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.aggregatedList({ folder: "folder",  });
-
-/*
-Purge scoped resources (zonal policies) from a folder level global
-VM extension policy, and then delete the global VM extension policy. Purge
-of the scoped resources is a pre-condition of the global VM extension
-policy deletion. The deletion of the global VM extension policy happens
-after the purge rollout is done, so it's not a part of the LRO. It's an
-automatic process that triggers in the backend.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.delete({ folder: "folder", globalVmExtensionPolicy: "globalVmExtensionPolicy",  });
-
-/*
-Gets details of a folder level GlobalVmExtensionPolicy.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.get({ folder: "folder", globalVmExtensionPolicy: "globalVmExtensionPolicy",  });
-
-/*
-Retrieves details of a specific VM extension.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.getVmExtension({ extensionName: "extensionName", folder: "folder",  });
-
-/*
-Creates a new folder level GlobalVmExtensionPolicy.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.insert({ folder: "folder",  });
-
-/*
-Lists folder level GlobalVmExtensionPolicies.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.list({ folder: "folder",  });
-
-/*
-Lists all VM extensions within a folder.
-This is a read-only API.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.listVmExtensions({ folder: "folder",  });
-
-/*
-Updates a folder level GlobalVmExtensionPolicy.
-*/
-await gapi.client.compute.folderGlobalVmExtensionPolicies.update({ folder: "folder", globalVmExtensionPolicy: "globalVmExtensionPolicy",  });
-
-/*
-Deletes a FolderRolloutPlan.
-*/
-await gapi.client.compute.folderRolloutPlans.delete({ folder: "folder", rolloutPlan: "rolloutPlan",  });
-
-/*
-Gets details of a single folder-scoped RolloutPlan.
-*/
-await gapi.client.compute.folderRolloutPlans.get({ folder: "folder", rolloutPlan: "rolloutPlan",  });
-
-/*
-Creates a new RolloutPlan in a given folder and location.
-*/
-await gapi.client.compute.folderRolloutPlans.insert({ folder: "folder",  });
-
-/*
-Lists FolderRolloutPlans in a given folder and location.
-*/
-await gapi.client.compute.folderRolloutPlans.list({ folder: "folder",  });
-
-/*
-Advances a Rollout to the next wave, or completes it if no waves remain.
-*/
-await gapi.client.compute.folderRollouts.advance({ folder: "folder", rollout: "rollout",  });
-
-/*
-Cancels a Rollout.
-*/
-await gapi.client.compute.folderRollouts.cancel({ folder: "folder", rollout: "rollout",  });
-
-/*
-Deletes a Rollout.
-*/
-await gapi.client.compute.folderRollouts.delete({ folder: "folder", rollout: "rollout",  });
-
-/*
-Gets details of a single folder-scoped Rollout.
-*/
-await gapi.client.compute.folderRollouts.get({ folder: "folder", rollout: "rollout",  });
-
-/*
-Lists Rollouts in a given folder and location.
-*/
-await gapi.client.compute.folderRollouts.list({ folder: "folder",  });
-
-/*
-Pauses a Rollout.
-*/
-await gapi.client.compute.folderRollouts.pause({ folder: "folder", rollout: "rollout",  });
-
-/*
-Resumes a Rollout.
-*/
-await gapi.client.compute.folderRollouts.resume({ folder: "folder", rollout: "rollout",  });
-
-/*
-Deletes a specified zone VM extension policy within a folder.
-*/
-await gapi.client.compute.folderZoneVmExtensionPolicies.delete({ folder: "folder", vmExtensionPolicy: "vmExtensionPolicy", zone: "zone",  });
-
-/*
-Retrieves details of a specific zone VM extension policy within a folder.
-*/
-await gapi.client.compute.folderZoneVmExtensionPolicies.get({ folder: "folder", vmExtensionPolicy: "vmExtensionPolicy", zone: "zone",  });
-
-/*
-Retrieves details of a specific VM extension within a folder.
-*/
-await gapi.client.compute.folderZoneVmExtensionPolicies.getVmExtension({ extensionName: "extensionName", folder: "folder", zone: "zone",  });
-
-/*
-Creates a new zone-level VM extension policy within a folder.
-*/
-await gapi.client.compute.folderZoneVmExtensionPolicies.insert({ folder: "folder", zone: "zone",  });
-
-/*
-Lists all VM extension policies within a specific zone for a folder.
-*/
-await gapi.client.compute.folderZoneVmExtensionPolicies.list({ folder: "folder", zone: "zone",  });
-
-/*
-Lists all VM extensions within a specific zone for a folder.
-This is a read-only API.
-*/
-await gapi.client.compute.folderZoneVmExtensionPolicies.listVmExtensions({ folder: "folder", zone: "zone",  });
-
-/*
-Modifies an existing zone VM extension policy within a folder.
-*/
-await gapi.client.compute.folderZoneVmExtensionPolicies.update({ folder: "folder", vmExtensionPolicy: "vmExtensionPolicy", zone: "zone",  });
-
-/*
 Retrieves an aggregated list of forwarding rules.
 
 To prevent failure, it is recommended that you set the
@@ -1129,17 +909,6 @@ await gapi.client.compute.globalAddresses.setLabels({ project: "project", resour
 Returns permissions that a caller has on the specified resource.
 */
 await gapi.client.compute.globalAddresses.testIamPermissions({ project: "project", resource: "resource",  });
-
-/*
-Retrieves the specified Operations resource.
-*/
-await gapi.client.compute.globalFolderOperations.get({ folder: "folder", operation: "operation",  });
-
-/*
-Retrieves a list of Operation resources contained within the specified
-folder.
-*/
-await gapi.client.compute.globalFolderOperations.list({ folder: "folder",  });
 
 /*
 Deletes the specified GlobalForwardingRule resource.
@@ -1363,11 +1132,6 @@ Gets details of a global VM extension policy.
 await gapi.client.compute.globalVmExtensionPolicies.get({ globalVmExtensionPolicy: "globalVmExtensionPolicy", project: "project",  });
 
 /*
-Retrieves details of a specific VM extension.
-*/
-await gapi.client.compute.globalVmExtensionPolicies.getVmExtension({ extensionName: "extensionName", project: "project",  });
-
-/*
 Creates a new project level GlobalVmExtensionPolicy.
 */
 await gapi.client.compute.globalVmExtensionPolicies.insert({ project: "project",  });
@@ -1376,12 +1140,6 @@ await gapi.client.compute.globalVmExtensionPolicies.insert({ project: "project",
 Lists global VM extension policies.
 */
 await gapi.client.compute.globalVmExtensionPolicies.list({ project: "project",  });
-
-/*
-Lists all VM extensions within a specific zone for a project.
-This is a read-only API.
-*/
-await gapi.client.compute.globalVmExtensionPolicies.listVmExtensions({ project: "project",  });
 
 /*
 Updates a global VM extension policy.
@@ -1627,8 +1385,8 @@ await gapi.client.compute.images.list({ project: "project",  });
 
 /*
 Patches the specified image with the data included in the request.
-Only the following fields can be modified: family, description, and
-architecture.
+Only the following fields can be modified: family, description,
+deprecation status.
 */
 await gapi.client.compute.images.patch({ image: "image", project: "project",  });
 
@@ -2155,9 +1913,7 @@ field;
 await gapi.client.compute.instances.deleteNetworkInterface({ instance: "instance", networkInterfaceName: "networkInterfaceName", project: "project", zone: "zone",  });
 
 /*
-Detaches a disk from an instance. To prevent issues on subsequent reboots
-of the instance, you must remove or comment out the disk's entry from
-the `/etc/fstab` file, if one exists, after detaching the disk.
+Detaches a disk from an instance.
 */
 await gapi.client.compute.instances.detachDisk({ deviceName: "deviceName", instance: "instance", project: "project", zone: "zone",  });
 
@@ -2387,12 +2143,6 @@ await gapi.client.compute.instances.suspend({ instance: "instance", project: "pr
 Returns permissions that a caller has on the specified resource.
 */
 await gapi.client.compute.instances.testIamPermissions({ project: "project", resource: "resource", zone: "zone",  });
-
-/*
-Initiates diagnostic troubleshooting on the specified instance.
-This operation cannot be cancelled.
-*/
-await gapi.client.compute.instances.troubleshoot({ instance: "instance", project: "project", zone: "zone",  });
 
 /*
 Updates an instance only if the necessary resources are available. This
@@ -3290,11 +3040,6 @@ Returns permissions that a caller has on the specified resource.
 await gapi.client.compute.networkFirewallPolicies.testIamPermissions({ project: "project", resource: "resource",  });
 
 /*
-Retrieves an aggregated list of NetworkLocationBindings.
-*/
-await gapi.client.compute.networkLocationBindings.aggregatedList({ project: "project",  });
-
-/*
 Returns the specified NetworkLocationBinding resource in the given scope.
 */
 await gapi.client.compute.networkLocationBindings.get({ networkLocationBinding: "networkLocationBinding", project: "project", region: "region",  });
@@ -3547,56 +3292,6 @@ project.
 await gapi.client.compute.nodeTypes.list({ project: "project", zone: "zone",  });
 
 /*
-Retrieves the list of all organization level VM Extension Policy resources
-available to the specified organization.
-
-To prevent failure, it's recommended that you set the
-`returnPartialSuccess` parameter to `true`.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.aggregatedList({ organization: "organization",  });
-
-/*
-Purge scoped resources (zonal policies) from an organization level global
-VM extension policy, and then delete the global VM extension policy. Purge
-of the scoped resources is a pre-condition of the global VM extension
-policy deletion. The deletion of the global VM extension policy happens
-after the purge rollout is done, so it's not a part of the LRO. It's an
-automatic process that triggers in the backend.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.delete({ globalVmExtensionPolicy: "globalVmExtensionPolicy", organization: "organization",  });
-
-/*
-Gets details of an organization level GlobalVmExtensionPolicy.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.get({ globalVmExtensionPolicy: "globalVmExtensionPolicy", organization: "organization",  });
-
-/*
-Retrieves details of a specific VM extension.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.getVmExtension({ extensionName: "extensionName", organization: "organization",  });
-
-/*
-Creates a new organization level GlobalVmExtensionPolicy.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.insert({ organization: "organization",  });
-
-/*
-Lists organization level GlobalVmExtensionPolicies.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.list({ organization: "organization",  });
-
-/*
-Lists all VM extensions within an organization.
-This is a read-only API.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.listVmExtensions({ organization: "organization",  });
-
-/*
-Updates an organization level GlobalVmExtensionPolicy.
-*/
-await gapi.client.compute.organizationGlobalVmExtensionPolicies.update({ globalVmExtensionPolicy: "globalVmExtensionPolicy", organization: "organization",  });
-
-/*
 Inserts an association for the specified security policy.
 
 This has billing implications.  Projects in the hierarchy with effective
@@ -3759,43 +3454,6 @@ await gapi.client.compute.organizationSnapshotRecycleBinPolicy.get({ organizatio
 Patches the SnapshotRecycleBinPolicy.
 */
 await gapi.client.compute.organizationSnapshotRecycleBinPolicy.patch({ organization: "organization",  });
-
-/*
-Deletes a specified zone VM extension policy within an organization.
-*/
-await gapi.client.compute.organizationZoneVmExtensionPolicies.delete({ organization: "organization", vmExtensionPolicy: "vmExtensionPolicy", zone: "zone",  });
-
-/*
-Retrieves details of a specific zone VM extension policy within an
-organization.
-*/
-await gapi.client.compute.organizationZoneVmExtensionPolicies.get({ organization: "organization", vmExtensionPolicy: "vmExtensionPolicy", zone: "zone",  });
-
-/*
-Retrieves details of a specific VM extension within an organization.
-*/
-await gapi.client.compute.organizationZoneVmExtensionPolicies.getVmExtension({ extensionName: "extensionName", organization: "organization", zone: "zone",  });
-
-/*
-Creates a new zone-level VM extension policy within an organization.
-*/
-await gapi.client.compute.organizationZoneVmExtensionPolicies.insert({ organization: "organization", zone: "zone",  });
-
-/*
-Lists all VM extension policies within a specific zone for an organization.
-*/
-await gapi.client.compute.organizationZoneVmExtensionPolicies.list({ organization: "organization", zone: "zone",  });
-
-/*
-Lists all VM extensions within a specific zone for an organization.
-This is a read-only API.
-*/
-await gapi.client.compute.organizationZoneVmExtensionPolicies.listVmExtensions({ organization: "organization", zone: "zone",  });
-
-/*
-Modifies an existing zone VM extension policy within an organization.
-*/
-await gapi.client.compute.organizationZoneVmExtensionPolicies.update({ organization: "organization", vmExtensionPolicy: "vmExtensionPolicy", zone: "zone",  });
 
 /*
 Retrieves an aggregated list of packetMirrorings.
@@ -5512,12 +5170,6 @@ Deletes the specified SslCertificate resource in the region.
 await gapi.client.compute.regionSslCertificates.delete({ project: "project", region: "region", sslCertificate: "sslCertificate",  });
 
 /*
-Returns the public encryption key used to encrypt the TLS private key
-before upload.
-*/
-await gapi.client.compute.regionSslCertificates.fetchEncryptionKey({ project: "project", region: "region",  });
-
-/*
 Returns the specified SslCertificate resource in the specified region. Get
 a list of available SSL certificates by making a list()
 request.
@@ -6385,12 +6037,6 @@ Deletes the specified SslCertificate resource.
 await gapi.client.compute.sslCertificates.delete({ project: "project", sslCertificate: "sslCertificate",  });
 
 /*
-Returns the public encryption key used to encrypt the TLS private key
-before upload.
-*/
-await gapi.client.compute.sslCertificates.fetchEncryptionKey({ project: "project",  });
-
-/*
 Returns the specified SslCertificate resource.
 */
 await gapi.client.compute.sslCertificates.get({ project: "project", sslCertificate: "sslCertificate",  });
@@ -7194,17 +6840,6 @@ patch format and processing rules.
 await gapi.client.compute.wireGroups.patch({ crossSiteNetwork: "crossSiteNetwork", project: "project", wireGroup: "wireGroup",  });
 
 /*
-Retrieves the specified Operations resource.
-*/
-await gapi.client.compute.zoneFolderOperations.get({ folder: "folder", operation: "operation", zone: "zone",  });
-
-/*
-Retrieves a list of Operation resources contained within the specified
-folder.
-*/
-await gapi.client.compute.zoneFolderOperations.list({ folder: "folder", zone: "zone",  });
-
-/*
 Deletes the specified zone-specific Operations resource.
 */
 await gapi.client.compute.zoneOperations.delete({ operation: "operation", project: "project", zone: "zone",  });
@@ -7240,17 +6875,6 @@ This method is called on a best-effort basis. Specifically:
 await gapi.client.compute.zoneOperations.wait({ operation: "operation", project: "project", zone: "zone",  });
 
 /*
-Retrieves the specified Operations resource.
-*/
-await gapi.client.compute.zoneOrganizationOperations.get({ operation: "operation", organization: "organization", zone: "zone",  });
-
-/*
-Retrieves a list of Operation resources contained within the specified
-organization.
-*/
-await gapi.client.compute.zoneOrganizationOperations.list({ organization: "organization", zone: "zone",  });
-
-/*
 Returns the specified Zone resource.
 */
 await gapi.client.compute.zones.get({ project: "project", zone: "zone",  });
@@ -7271,11 +6895,6 @@ Retrieves details of a specific zone VM extension policy within a project.
 await gapi.client.compute.zoneVmExtensionPolicies.get({ project: "project", vmExtensionPolicy: "vmExtensionPolicy", zone: "zone",  });
 
 /*
-Retrieves details of a specific VM extension within a project.
-*/
-await gapi.client.compute.zoneVmExtensionPolicies.getVmExtension({ extensionName: "extensionName", project: "project", zone: "zone",  });
-
-/*
 Creates a new zone-level VM extension policy within a project.
 */
 await gapi.client.compute.zoneVmExtensionPolicies.insert({ project: "project", zone: "zone",  });
@@ -7284,12 +6903,6 @@ await gapi.client.compute.zoneVmExtensionPolicies.insert({ project: "project", z
 Lists all VM extension policies within a specific zone for a project.
 */
 await gapi.client.compute.zoneVmExtensionPolicies.list({ project: "project", zone: "zone",  });
-
-/*
-Lists all VM extensions within a specific zone for a project.
-This is a read-only API.
-*/
-await gapi.client.compute.zoneVmExtensionPolicies.listVmExtensions({ project: "project", zone: "zone",  });
 
 /*
 Modifies an existing zone VM extension policy within a project.
