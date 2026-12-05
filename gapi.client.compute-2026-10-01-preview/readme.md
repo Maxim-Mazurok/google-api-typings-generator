@@ -1602,8 +1602,8 @@ await gapi.client.compute.images.list({ project: "project",  });
 
 /*
 Patches the specified image with the data included in the request.
-Only the following fields can be modified: family, description,
-deprecation status.
+Only the following fields can be modified: family, description, and
+architecture.
 */
 await gapi.client.compute.images.patch({ image: "image", project: "project",  });
 
@@ -2130,7 +2130,9 @@ field;
 await gapi.client.compute.instances.deleteNetworkInterface({ instance: "instance", networkInterfaceName: "networkInterfaceName", project: "project", zone: "zone",  });
 
 /*
-Detaches a disk from an instance.
+Detaches a disk from an instance. To prevent issues on subsequent reboots
+of the instance, you must remove or comment out the disk's entry from
+the `/etc/fstab` file, if one exists, after detaching the disk.
 */
 await gapi.client.compute.instances.detachDisk({ deviceName: "deviceName", instance: "instance", project: "project", zone: "zone",  });
 
@@ -2360,6 +2362,12 @@ await gapi.client.compute.instances.suspend({ instance: "instance", project: "pr
 Returns permissions that a caller has on the specified resource.
 */
 await gapi.client.compute.instances.testIamPermissions({ project: "project", resource: "resource", zone: "zone",  });
+
+/*
+Initiates diagnostic troubleshooting on the specified instance.
+This operation cannot be cancelled.
+*/
+await gapi.client.compute.instances.troubleshoot({ instance: "instance", project: "project", zone: "zone",  });
 
 /*
 Updates an instance only if the necessary resources are available. This
