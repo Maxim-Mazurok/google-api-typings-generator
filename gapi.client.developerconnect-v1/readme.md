@@ -67,12 +67,6 @@ var client_id = '',
   scope = [
     // See, edit, configure, and delete your Google Cloud data and see the email address for your Google Account.
     'https://www.googleapis.com/auth/cloud-platform',
-
-    // See your Google Cloud Developer Connect data and the email address of your Google Account
-    'https://www.googleapis.com/auth/developerconnect.read-only',
-
-    // See, edit, configure, and delete your Google Cloud Developer Connect data and see the email address for your Google Account
-    'https://www.googleapis.com/auth/developerconnect.read-write',
   ],
   immediate = true;
 // ...
