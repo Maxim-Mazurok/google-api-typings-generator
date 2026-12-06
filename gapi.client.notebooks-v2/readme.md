@@ -65,9 +65,6 @@ var client_id = '',
 
     // See, edit, configure, and delete your Google Cloud Agent Platform Workbench Instances data and see the email address for your Google Account
     'https://www.googleapis.com/auth/notebooks',
-
-    // See your Google Cloud Agent Platform Workbench Instances data and the email address of your Google Account
-    'https://www.googleapis.com/auth/notebooks.readonly',
   ],
   immediate = true;
 // ...
