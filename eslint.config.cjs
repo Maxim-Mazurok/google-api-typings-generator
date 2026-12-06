@@ -21,6 +21,7 @@ module.exports = [
   },
   {
     ignores: [
+      '.claude/',
       'dist/',
       'types/',
       'test/restDocs/*.json',
