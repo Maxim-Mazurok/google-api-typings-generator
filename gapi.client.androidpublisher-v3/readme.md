@@ -225,21 +225,21 @@ await gapi.client.androidpublisher.edits.validate({
 });
 
 /*
-Creates a new external transaction.
+Creates a new external transaction. See [Configure Play Console permissions](https://developer.android.com/google/play/billing/outside-gpb-backend#configure-permissions) for required Play Console permissions to use this API.
 */
 await gapi.client.androidpublisher.externaltransactions.createexternaltransaction(
   {parent: 'parent'},
 );
 
 /*
-Gets an existing external transaction.
+Gets an existing external transaction. See [Configure Play Console permissions](https://developer.android.com/google/play/billing/outside-gpb-backend#configure-permissions) for required Play Console permissions to use this API.
 */
 await gapi.client.androidpublisher.externaltransactions.getexternaltransaction({
   name: 'name',
 });
 
 /*
-Refunds or partially refunds an existing external transaction.
+Refunds or partially refunds an existing external transaction. See [Configure Play Console permissions](https://developer.android.com/google/play/billing/outside-gpb-backend#configure-permissions) for required Play Console permissions to use this API.
 */
 await gapi.client.androidpublisher.externaltransactions.refundexternaltransaction(
   {name: 'name'},
