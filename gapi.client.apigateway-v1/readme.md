@@ -59,6 +59,12 @@ Don't forget to authenticate your client before sending any request to resources
 // declare client_id registered in Google Developers Console
 var client_id = '',
   scope = [
+    // See, edit, configure, and delete your Google Cloud API Gateway data and see the email address for your Google Account
+    'https://www.googleapis.com/auth/apigateway',
+
+    // See your Google Cloud API Gateway data and the email address of your Google Account
+    'https://www.googleapis.com/auth/apigateway.readonly',
+
     // See, edit, configure, and delete your Google Cloud data and see the email address for your Google Account.
     'https://www.googleapis.com/auth/cloud-platform',
   ],
