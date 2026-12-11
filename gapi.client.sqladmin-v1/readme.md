@@ -190,6 +190,32 @@ await gapi.client.sql.connect.resolve({
 });
 
 /*
+Delete customer managed certificate bundle for an existing Cloud SQL instance.
+*/
+await gapi.client.sql.customerManagedCertificates.delete({
+  certificateBundle: 'certificateBundle',
+  instance: 'instance',
+  project: 'project',
+});
+
+/*
+List all customer managed certificate bundles for an existing Cloud SQL instance.
+*/
+await gapi.client.sql.customerManagedCertificates.list({
+  instance: 'instance',
+  project: 'project',
+});
+
+/*
+Upload and update customer managed certificate bundle for an existing Cloud SQL instance.
+*/
+await gapi.client.sql.customerManagedCertificates.update({
+  certificateBundle: 'certificateBundle',
+  instance: 'instance',
+  project: 'project',
+});
+
+/*
 Deletes a database from a Cloud SQL instance.
 */
 await gapi.client.sql.databases.delete({
@@ -314,6 +340,14 @@ await gapi.client.sql.instances.demoteMaster({
 Execute SQL statements.
 */
 await gapi.client.sql.instances.executeSql({
+  instance: 'instance',
+  project: 'project',
+});
+
+/*
+Execute SQL statements in read-only mode.
+*/
+await gapi.client.sql.instances.executeSqlReadOnly({
   instance: 'instance',
   project: 'project',
 });
@@ -475,9 +509,25 @@ await gapi.client.sql.instances.RotateServerCertificate({
 });
 
 /*
+Starts a Cloud SQL instance.
+*/
+await gapi.client.sql.instances.start({
+  instance: 'instance',
+  project: 'project',
+});
+
+/*
 Starts the replication in the read replica instance.
 */
 await gapi.client.sql.instances.startReplica({
+  instance: 'instance',
+  project: 'project',
+});
+
+/*
+Stops a Cloud SQL instance.
+*/
+await gapi.client.sql.instances.stop({
   instance: 'instance',
   project: 'project',
 });

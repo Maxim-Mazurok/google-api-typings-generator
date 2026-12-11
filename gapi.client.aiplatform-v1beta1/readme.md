@@ -201,6 +201,11 @@ Downloads a file. The response body is the file's bytes, with the file's own med
 await gapi.client.aiplatform.media.download({name: 'name'});
 
 /*
+Upload a file into a RagCorpus.
+*/
+await gapi.client.aiplatform.media.upload({parent: 'parent'});
+
+/*
 Ingests events for a Memory Bank.
 */
 await gapi.client.aiplatform.memoryBanks.ingestEvents({parent: 'parent'});

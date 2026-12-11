@@ -67,15 +67,6 @@ var client_id = '',
   scope = [
     // See, edit, configure, and delete your Google Cloud data and see the email address for your Google Account.
     'https://www.googleapis.com/auth/cloud-platform',
-
-    // View your data across Google Cloud services and see the email address of your Google Account
-    'https://www.googleapis.com/auth/cloud-platform.read-only',
-
-    // See, edit, configure, and delete your Google Cloud Developer Device Platform data and see the email address for your Google Account
-    'https://www.googleapis.com/auth/developer-device-platform',
-
-    // See your Google Cloud Developer Device Platform data and the email address of your Google Account
-    'https://www.googleapis.com/auth/developer-device-platform.readonly',
   ],
   immediate = true;
 // ...
