@@ -87,6 +87,13 @@ After that you can use Google Wallet API resources: <!-- TODO: make this work fo
 
 ```typescript
 /*
+Returns analytics for a particular class over a requested date range.
+*/
+await gapi.client.walletobjects.analytics.queryAnalytics({
+  issuerId: 'issuerId',
+});
+
+/*
 Adds a message to the event ticket class referenced by the given class ID.
 */
 await gapi.client.walletobjects.eventticketclass.addmessage({

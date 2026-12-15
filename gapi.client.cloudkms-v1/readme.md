@@ -90,7 +90,7 @@ Returns the AutokeyConfig for a folder or project.
 await gapi.client.cloudkms.folders.getAutokeyConfig({name: 'name'});
 
 /*
-Gets the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project.
+Gets the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project. # IAM Permissions Authorization requires the following IAM permission on the specified resource `name`: - `cloudkms.kajPolicyConfigs.get`
 */
 await gapi.client.cloudkms.folders.getKajPolicyConfig({name: 'name'});
 
@@ -107,17 +107,17 @@ Updates the AutokeyConfig for a folder or a project. The caller must have both `
 await gapi.client.cloudkms.folders.updateAutokeyConfig({name: 'name'});
 
 /*
-Updates the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project.
+Updates the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project. # IAM Permissions Authorization requires the following IAM permission on the specified resource `key_access_justifications_policy_config.name`: - `cloudkms.kajPolicyConfigs.update`
 */
 await gapi.client.cloudkms.folders.updateKajPolicyConfig({name: 'name'});
 
 /*
-Gets the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project.
+Gets the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project. # IAM Permissions Authorization requires the following IAM permission on the specified resource `name`: - `cloudkms.kajPolicyConfigs.get`
 */
 await gapi.client.cloudkms.organizations.getKajPolicyConfig({name: 'name'});
 
 /*
-Updates the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project.
+Updates the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project. # IAM Permissions Authorization requires the following IAM permission on the specified resource `key_access_justifications_policy_config.name`: - `cloudkms.kajPolicyConfigs.update`
 */
 await gapi.client.cloudkms.organizations.updateKajPolicyConfig({name: 'name'});
 
@@ -127,7 +127,7 @@ Returns the AutokeyConfig for a folder or project.
 await gapi.client.cloudkms.projects.getAutokeyConfig({name: 'name'});
 
 /*
-Gets the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project.
+Gets the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project. # IAM Permissions Authorization requires the following IAM permission on the specified resource `name`: - `cloudkms.kajPolicyConfigs.get`
 */
 await gapi.client.cloudkms.projects.getKajPolicyConfig({name: 'name'});
 
@@ -139,14 +139,14 @@ await gapi.client.cloudkms.projects.showEffectiveAutokeyConfig({
 });
 
 /*
-Returns the KeyAccessJustificationsEnrollmentConfig of the resource closest to the given project in hierarchy.
+Returns the KeyAccessJustificationsEnrollmentConfig of the resource closest to the given project in hierarchy. # IAM Permissions Authorization requires the following IAM permission on the specified resource `project`: - `cloudkms.projects.showEffectiveKajEnrollmentConfig`
 */
 await gapi.client.cloudkms.projects.showEffectiveKeyAccessJustificationsEnrollmentConfig(
   {project: 'project'},
 );
 
 /*
-Returns the KeyAccessJustificationsPolicyConfig of the resource closest to the given project in hierarchy.
+Returns the KeyAccessJustificationsPolicyConfig of the resource closest to the given project in hierarchy. # IAM Permissions Authorization requires the following IAM permission on the specified resource `project`: - `cloudkms.projects.showEffectiveKajPolicyConfig`
 */
 await gapi.client.cloudkms.projects.showEffectiveKeyAccessJustificationsPolicyConfig(
   {project: 'project'},
@@ -158,7 +158,7 @@ Updates the AutokeyConfig for a folder or a project. The caller must have both `
 await gapi.client.cloudkms.projects.updateAutokeyConfig({name: 'name'});
 
 /*
-Updates the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project.
+Updates the KeyAccessJustificationsPolicyConfig for a given organization, folder, or project. # IAM Permissions Authorization requires the following IAM permission on the specified resource `key_access_justifications_policy_config.name`: - `cloudkms.kajPolicyConfigs.update`
 */
 await gapi.client.cloudkms.projects.updateKajPolicyConfig({name: 'name'});
 ```

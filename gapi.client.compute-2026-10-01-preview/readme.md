@@ -135,6 +135,31 @@ Queries hierarchical formability over dense reservations.
 await gapi.client.compute.acceleratorInterconnects.queryFormability({ project: "project", zone: "zone",  });
 
 /*
+Deletes the specified AcceleratorPodController resource.
+*/
+await gapi.client.compute.acceleratorPodControllers.delete({ project: "project", resourceId: "resourceId", zone: "zone",  });
+
+/*
+Gets the specified AcceleratorPodController resource.
+*/
+await gapi.client.compute.acceleratorPodControllers.get({ project: "project", resourceId: "resourceId", zone: "zone",  });
+
+/*
+Inserts a new AcceleratorPodController resource.
+*/
+await gapi.client.compute.acceleratorPodControllers.insert({ project: "project", zone: "zone",  });
+
+/*
+Lists the AcceleratorPodController resources in the specified zone.
+*/
+await gapi.client.compute.acceleratorPodControllers.list({ project: "project", zone: "zone",  });
+
+/*
+Patches the specified AcceleratorPodController resource.
+*/
+await gapi.client.compute.acceleratorPodControllers.patch({ project: "project", resourceId: "resourceId", zone: "zone",  });
+
+/*
 Retrieves an aggregated list of accelerator types.
 
 To prevent failure, it is recommended that you set the

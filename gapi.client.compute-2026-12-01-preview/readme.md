@@ -1491,6 +1491,12 @@ Retrieves a list of hosts.
 await gapi.client.compute.hosts.list({ association: "association", project: "project", zone: "zone",  });
 
 /*
+Allows customers to report a faulty host and trigger diagnosis,
+quarantine, or repair.
+*/
+await gapi.client.compute.hosts.reportFaulty({ association: "association", host: "host", project: "project", zone: "zone",  });
+
+/*
 Deletes the specified HttpHealthCheck resource.
 */
 await gapi.client.compute.httpHealthChecks.delete({ httpHealthCheck: "httpHealthCheck", project: "project",  });
