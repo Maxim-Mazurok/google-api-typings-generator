@@ -67,9 +67,6 @@ var client_id = '',
   scope = [
     // Read, write, and delete your Colab resources
     'https://www.googleapis.com/auth/colaboratory',
-
-    // Read-only access to your Colab resources
-    'https://www.googleapis.com/auth/colaboratory.readonly',
   ],
   immediate = true;
 // ...
