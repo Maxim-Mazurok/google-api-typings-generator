@@ -921,7 +921,7 @@ declare namespace gapi.client {
     interface Table {
       /** If specified, automated backups are enabled for this table. Otherwise, automated backups are disabled. */
       automatedBackupPolicy?: AutomatedBackupPolicy;
-      /** If specified, enable the change stream on this table. Otherwise, the change stream is disabled and the change stream is not retained. */
+      /** If specified, enables the change stream on every cluster of this table with the given retention. If unset, no table-level change stream is configured. */
       changeStreamConfig?: ChangeStreamConfig;
       /** Output only. Map from cluster ID to per-cluster table state. If it could not be determined whether or not the table has data in a particular cluster (for example, if its zone is unavailable), then there will be an entry for the cluster with UNKNOWN `replication_status`. Views: `REPLICATION_VIEW`, `ENCRYPTION_VIEW`, `FULL` */
       clusterStates?: {[P in string]: ClusterState};
