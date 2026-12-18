@@ -86,10 +86,7 @@ gapi.auth.authorize(
 After that you can use Google Cloud Data Catalog API resources: <!-- TODO: make this work for multiple namespaces -->
 
 ```typescript
-/*
-Searches Data Catalog for multiple resources like entries, tags that match a query. This is a custom method (https://cloud.google.com/apis/design/custom_methods) and does not return the complete resource, only the resource identifier and high level fields. Clients can subsequently call `Get` methods. Note that Data Catalog search queries do not guarantee full recall. Query results that match your query may not be returned, even in subsequent result pages. Also note that results returned (and not returned) can vary across repeated search queries. See [Data Catalog Search Syntax](https://cloud.google.com/data-catalog/docs/how-to/search-reference) for more information.
-*/
-await gapi.client.datacatalog.catalog.search({});
+
 ```
 
 For provenance information see [Provenance section on NPM](https://www.npmjs.com/package/@maxim_mazurok/gapi.client.datacatalog-v1beta1#Provenance:~:text=none-,Provenance,-Built%20and%20signed)

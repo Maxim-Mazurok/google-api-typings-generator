@@ -1,6 +1,6 @@
 # TypeScript typings for Cloud SQL Admin API v1beta4
 
-Cloud SQL Admin API.
+Cloud SQL Admin API
 For detailed description please check [documentation](https://cloud.google.com/sql/docs).
 
 ## Installing
