@@ -35,7 +35,7 @@
     "type-check": "node node_modules/typescript-go/bin/tsc --noEmit"
   },
   "devDependencies": {
-    "@definitelytyped/dtslint": "0.2.53",
+    "@definitelytyped/dtslint": "0.2.54",
     "@definitelytyped/eslint-plugin": "0.1.40",
     "@expo/spawn-async": "^1.8.0",
     "@octokit/rest": "^22.0.1",
